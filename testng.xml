@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="BrowserSuite">
+    <test name="BrowserTests">
+        <parameter name="browserName" value="${browser.name}" />
+        <parameter name="locale" value="${locale}" />
+        <classes>
+            <class name="tests.TestCase0" />
+        </classes>
+    </test>
+</suite>
